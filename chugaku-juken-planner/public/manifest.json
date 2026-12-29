@@ -1,0 +1,9 @@
+{
+  "name": "スタディストーリー（中学受験向け学習管理アプリ）",
+  "short_name": "スタディストーリー",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": []
+}
